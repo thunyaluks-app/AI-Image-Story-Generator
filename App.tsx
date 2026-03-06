@@ -445,7 +445,7 @@ const App: React.FC = () => {
                     <p className="mt-3 text-lg text-gray-300">
                         stunning high-quality visuals & amazing stories by Thunyaluk AI
                     </p>
-                    <p className="text-sm font-bold text-gray-500 mt-2 tracking-widest">thunyaluks</p>
+                    <p className="text-sm font-bold text-gray-500 mt-2 tracking-widest">ts</p>
                 </header>
 
                 <main className="mb-10">
